@@ -2,18 +2,20 @@
 
 namespace App\Http\Controllers;
 
+use App\Http\Controllers\Controller;
+use Inertia\Inertia;
+// Assuming your Sessions/Courses model is named Course
 use App\Models\Course;
-use App\Models\Competition;
-use App\Models\Article;
 
 class HomeController extends Controller
 {
     public function index()
     {
-        $courses = Course::latest()->take(5)->get();
-        $competitions = Competition::latest()->take(5)->get();
-        $articles = Article::latest()->take(5)->get();
+        // Fetch the data needed for your landing page design
+        $latestCourses = Course::with('author')->latest()->take(3)->get();
 
-        return view('home', compact('courses', 'competitions', 'articles'));
+        return Inertia::render('Home', [
+            'sessions' => $latestCourses, // Matches the 'sessions' prop in Home.vue
+        ]);
     }
 }
