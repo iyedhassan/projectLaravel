@@ -12,8 +12,8 @@ defineProps({
             imageUrl: "/images/session-placeholder.jpg", // Placeholder or dynamic image path
             isLive: true,
             speaker: "Soufyan Rachdi",
-            time: "20:00",
-            date: "10/11/2025",
+            time_scheduled: "20:00",
+            date_scheduled: "10/11/2025",
             location: "Discord", // The new location field
         }),
     },
@@ -30,7 +30,7 @@ defineProps({
 
         <div class="relative h-60 border rounded-md border-black overflow-hidden">
             <img
-                :src="session.imageUrl"
+                :src="session.image_url"
                 :alt="session.title"
                 class="absolute inset-0 w-full h-full object-cover"
             />
@@ -54,12 +54,12 @@ defineProps({
 
                 <p class="flex items-center space-x-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-cyan-primary" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l3 3a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd" /></svg>
-                    <span>{{ session.time }}</span>
+                    <span>{{ session.time_scheduled }}</span>
                 </p>
 
                 <p class="flex items-center space-x-2">
                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-cyan-primary" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clip-rule="evenodd" /></svg>
-                    <span>{{ session.date }}</span>
+                    <span>{{ session.date_scheduled }}</span>
                 </p>
 
                 <p class="flex items-center space-x-2">

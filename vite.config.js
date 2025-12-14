@@ -8,6 +8,9 @@ import vue from '@vitejs/plugin-vue';
 import { fileURLToPath, URL } from 'node:url';
 
 export default defineConfig({
+    server: {
+        host: 'localhost', // Or '127.0.0.1'
+    },
     plugins: [
         // 2. THIS IS THE BLOCK THAT WAS MISSING OR BROKEN
         laravel({

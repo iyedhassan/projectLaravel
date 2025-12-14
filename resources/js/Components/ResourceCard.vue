@@ -19,7 +19,7 @@ const props = defineProps({
 
 // Helper to determine the visual style based on the resource type
 const typeStyles = computed(() => {
-    switch (props.resource.type.toLowerCase()) {
+    switch (props.resource.topic.toLowerCase()) {
         case 'article':
         case 'documentation':
             return {
@@ -60,7 +60,7 @@ const typeStyles = computed(() => {
                     </div>
                 <span class="text-xs border border-black font-semibold uppercase tracking-wider rounded-full px-3 py-1"
                       :class="typeStyles.color">
-                    {{ resource.type }}
+                    {{ resource.topic }}
                 </span>
             </div>
 

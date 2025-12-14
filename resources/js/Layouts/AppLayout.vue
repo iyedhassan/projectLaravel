@@ -22,9 +22,9 @@ defineProps({
                 </a>
 
                 <div class="flex space-x-10 text-xl font-bold text-dark-blue">
-                    <a href="/courses" class="hover:text-cyan-primary transition duration-200">Sessions</a>
-                    <a href="/articles" class="hover:text-cyan-primary transition duration-200">Resources</a>
-                    <a href="/competitions" class="hover:text-cyan-primary transition duration-200">Contests</a>
+                    <a href="/sessions" class="hover:text-cyan-primary transition duration-200">Sessions</a>
+                    <a href="/resources" class="hover:text-cyan-primary transition duration-200">Resources</a>
+                    <a href="/contests" class="hover:text-cyan-primary transition duration-200">Contests</a>
                     <a href="/profile" class="hover:text-cyan-primary transition duration-200">Profile</a>
                 </div>
             </div>
