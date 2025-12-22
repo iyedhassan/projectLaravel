@@ -1,3 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+@font-face {
+    font-family: 'Junicode';
+    src: url('./fonts/Junicode.woff2') format('woff2');
+    font-weight: 400;
+    /* Assuming Junicode-Bold is the 700 weight */
+    font-style: normal;
+    font-display: swap;
+    /* Best practice for loading */
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
